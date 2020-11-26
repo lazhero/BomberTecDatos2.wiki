@@ -45,11 +45,10 @@ for(int i=0;i < len; i++){
 ```
 ***
 
-## Matrix
+## Grafo
+Un grafo puede definirse como un con un conjunto de datos interrelacionados con un fin lógico, el grafo implementado se utilizó para la creación del mapa sobre el que caminan los jugadores,  a su vez fue utilizado para los distintos algoritmos como a estrella y el backtracking
 A matrix can be thought of as a two-dimensional array or an array of arrays.
 
-The matrix was used while reading the csv files
 
-![](https://i.pinimg.com/originals/d1/bc/c3/d1bcc31daa4d09ca488af753b2c32dd8.jpg)
 
 ***
