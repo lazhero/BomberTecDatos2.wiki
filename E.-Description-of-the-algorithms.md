@@ -70,7 +70,7 @@ Este es el código empleado para el bactraking
 ### A*
 
 A* se implemento utilizando un grafo, el cual se define mediante el metodo de la matriz de relacion, donde el A* considera:
-* Que dos nodos estan relacionados entre si.
+* Si dos nodos estan relacionados entre si.
 * Si el precio es mayor que cero. 
 * Si el precio es mayor o igual que cero.
 * Si el precio es menor que el max int que permite C#. 
