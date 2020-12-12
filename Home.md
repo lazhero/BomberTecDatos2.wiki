@@ -7,9 +7,9 @@
 
 **Students:**
 
-**Adrian Gonzales**
+**Adrian Gonzalez Jimenez / 2019173563**
 
-**Luis Andrey Zuñiga Hernández**
+**Luis Andrey Zuñiga Hernández / 2019065476**
 
 **Gabriel Solano Coronado / 2019033687**
 
