@@ -75,7 +75,7 @@ A* se implemento utilizando un grafo, el cual se define mediante el metodo de la
 * Si el precio es mayor o igual que cero.
 * Si el precio es menor que el max int que permite C#. 
 
-Dentro del juego el mapa es un grafo, donde las relaciones estan dadas de la siguiente manera: si hay un bloque arriba se considera cerrada (infinito / max value) y si esta abierta tiene costo X, no existen diagonales. 
+Dentro del juego el mapa es un grafo, donde las relaciones estan dadas de la siguiente manera: si hay un bloque arriba se considera cerrada (infinito / max value) y si esta abierta tiene costo X.
 
 En este punto se utiliza A* para calcular desde el lugar donde esta el jugador que se implemento con colisiones con el suelo, cada bloque tiene un numero que se le asigna cuando que se hace el proceso de backtracking, mediante eso determina en que posicion esta. 
 
