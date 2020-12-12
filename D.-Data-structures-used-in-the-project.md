@@ -43,6 +43,9 @@ for(int i=0;i < len; i++){
 }
 
 ```
+
+![](https://prepinsta.com/wp-content/uploads/elementor/thumbs/Introduction-to-Circular-Linked-Lists-onkiack0i5jb0qkns9ufgdrxhqpop7vkj5d6l630n4.png)
+
 ***
 
 ## Grafo
