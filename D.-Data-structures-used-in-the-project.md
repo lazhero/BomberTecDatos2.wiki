@@ -51,11 +51,10 @@ for(int i=0;i < len; i++){
 
 ## Grafo
 
-![](https://revistadigital.inesem.es/informatica-y-tics/files/2017/03/Sin-t%C3%ADtulo-1.png)
-
 Un grafo puede definirse como un con un conjunto de datos interrelacionados con un fin lógico, el grafo implementado se utilizó para la creación del mapa sobre el que caminan los jugadores,  a su vez fue utilizado para los distintos algoritmos como a estrella y el backtracking
 A matrix can be thought of as a two-dimensional array or an array of arrays.
 
 
+![](https://revistadigital.inesem.es/informatica-y-tics/files/2017/03/Sin-t%C3%ADtulo-1.png)
 
 ***
