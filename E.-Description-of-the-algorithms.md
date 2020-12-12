@@ -2,7 +2,7 @@
 # Introducción
 ***
 
-A continuación se procederá a explicar los algoritmos utilizados en este proyecto, primero considerar que los principales objetivos de este mismo, es hacer un juego al estilo Bomberman, con personajes jugables y bots con inteligencia artificial, un mapa generado por backtracking, pathfinding A*, objetos consumibles, un algoritmo genético y demás
+A continuación se procederá a explicar los algoritmos utilizados en este proyecto, primero considerar que los principales objetivos de este mismo, es hacer un juego al estilo Bomberman, con personajes jugables, un mapa generado por backtracking, pathfinding A*,un algoritmo genético y demás
 
 
 
@@ -73,20 +73,9 @@ A* se implemetno utilizando un grafo el cual se define mediante el metodo de la 
 
 ***
 
-
-
-
-***
-### Power Ups
-***
-
-***
-### IA
-***
-
 ***
 ### Algoritmo Genético
 
-
+Para los algoritmos geneticos se implemento un array con probabilidades, el fitness se define en base al exito que tiene dicho bot, su exito es basado en la cantidad de jugadores que elimina y la cantidad de vida que pierde, la poblacion se define al azar y cada n ciclos se elige los que se quedan.
 
 ***
