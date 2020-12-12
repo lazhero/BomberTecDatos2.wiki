@@ -11,6 +11,6 @@
 
 **Luis Andrey Zuñiga Hernández**
 
-**Gabriel**
+**Gabriel Solano Coronado / 2019033687**
 
-**Miguel**
+**Miguel Mesén Molina / 2019227371**
