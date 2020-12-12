@@ -3,6 +3,8 @@
 ***
 ### Lista Doblemente Enlazada
 
+![](https://prepinsta.com/wp-content/uploads/elementor/thumbs/Introduction-to-Circular-Linked-Lists-onkiack0i5jb0qkns9ufgdrxhqpop7vkj5d6l630n4.png)
+
 ***
 ## ¿Que es una lista doblemente enlazada?
 Es una estructura de datos donde estos (sus nodos) poseen una referencia del nodo que los sigue y el que les antecede, por lo cual el movimiento de corrimiento es más dinámico en ambas direcciones.
@@ -44,7 +46,6 @@ for(int i=0;i < len; i++){
 
 ```
 
-![](https://prepinsta.com/wp-content/uploads/elementor/thumbs/Introduction-to-Circular-Linked-Lists-onkiack0i5jb0qkns9ufgdrxhqpop7vkj5d6l630n4.png)
 
 ***
 
