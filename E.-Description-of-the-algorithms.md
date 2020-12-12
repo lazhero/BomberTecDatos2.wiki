@@ -77,7 +77,9 @@ A* se implemento utilizando un grafo, el cual se define mediante el metodo de la
 
 Dentro del juego el mapa es un grafo, donde las relaciones estan dadas de la siguiente manera: si hay un bloque arriba se considera cerrada (infinito / max value) y si esta abierta tiene costo X, no existen diagonales. 
 
-En este punto se utiliza A* para calcular desde el lugar donde esta el jugador que se implemento con colisiones con el suelo, cada bloque tiene un numero que se le asigna cuando que se hace el proceso de backtracking, mediante eso determina en que posicion esta. Luego con geneticos determina si va ir detras de un item, jugador, etc. Consigue la posicion de alguno de estos, ya con eso se tiene posicion inicial y posicion final, con eso es suficiente para poder utilizar A*para dirigirse a esa posicion. Siempre que haya que trasladarse se utiliza este algoritmo.
+En este punto se utiliza A* para calcular desde el lugar donde esta el jugador que se implemento con colisiones con el suelo, cada bloque tiene un numero que se le asigna cuando que se hace el proceso de backtracking, mediante eso determina en que posicion esta. 
+
+Con el algoritmo genetico se determina si el personaje va ir detras de un item o detras de un jugador. Consigue la posicion de alguno de estos, ya con eso se tiene posicion inicial y posicion final, con eso es suficiente para poder utilizar A* para dirigirse a esa posicion. Siempre que un enemigo deba trasladarse este algoritmo es utilizado.
 
 ***
 
