@@ -1,6 +1,6 @@
 ![](https://www.tec.ac.cr/sites/default/files/media/branding/logo-tec.png)
 
-# ALGORITHMS AND DATA STRUCTURES 2
+# ALGORITHMS AND DATA STRUCTURES II
 ## Computer Engineering
 ## Second project, II semester 2020
 **Profesor: Isaac Ramírez Herrera**
